@@ -1,5 +1,5 @@
 @php defined('BASEPATH') || exit('No direct script access allowed'); @endphp
-@php defined('THEME_VERSION') or define('THEME_VERSION', 'v2409.0.0') @endphp
+@php defined('THEME_VERSION') or define('THEME_VERSION', 'v2611.0.0') @endphp
 @php defined('FOTO_TIDAK_TERSEDIA') or define('FOTO_TIDAK_TERSEDIA', theme_config('foto_tidak_tersedia') ? base_url(theme_config('foto_tidak_tersedia')) : asset('images/404-image-not-found.jpg')) @endphp
 @php $desa_title =  ucwords(setting('sebutan_desa')) . ' '. $desa['nama_desa'] . ' '. ucwords(setting('sebutan_kecamatan')) . ' '. $desa['nama_kecamatan'] . ' '. ucwords(setting('sebutan_kabupaten')) . ' '. $desa['nama_kabupaten']; @endphp
 
@@ -166,4 +166,3 @@
 <script src="{{ theme_asset('js/html5shiv.min.js') }}"></script>
 <script src="{{ theme_asset('js/respond.min.js') }}"></script>
 <![endif]-->
-{!! view('admin.layouts.components.token') !!}
