@@ -12,6 +12,7 @@ Catatan Rilis v2611.0.0 :
 4. Peta: PENGATURAN_WILAYAH dan PENGATURAN_INFRASTRUKTUR tampil sebagai string 'Array' sehingga layer default tidak aktif — kini @json, checkbox layer tercentang benar.
 5. Kolom cari double-escape (a"b tampil a&amp;quot;b) — diperbaiki.
 6. Token CSRF (anti-csrf.js + jquery.cookie) ke-load 2x di tiap halaman — kini 1x.
+7. Peta: label marker kantor kini 'Kantor {sebutan_desa}' (argumen ke-6 set_marker_desa_content, mengikuti Esensi 2611.1.0 / #12214) — sebelumnya label default 'Kantor Desa' meski sebutan desa bukan Desa.
 
 ### KEAMANAN :
 1. Pesan flash notifikasi (success/error/warning/information) di pengaduan kini escaped — sebelumnya raw.
